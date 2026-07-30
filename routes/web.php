@@ -42,7 +42,7 @@ Route::post('backend/logout', [LoginController::class, 'logoutBackend'])->name('
 
 
 // Route::get('backend/user', [UserController::class, 'index'])->name('backend.user')->middleware('auth');
-Route::resource('backend/user', UserController::class)->middleware('auth');
+// Route::resource('backend/user', UserController::class)->middleware('auth');
 // Super Admin -> akses penuh
 Route::middleware(['auth', 'role:0'])->group(function () {
     Route::resource('backend/user', UserController::class);

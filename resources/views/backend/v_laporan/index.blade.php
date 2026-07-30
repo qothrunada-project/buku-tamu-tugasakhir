@@ -101,7 +101,7 @@
                                 <select name="id_pejabat" class="form-control">
                                     <option value="">-- Semua Pejabat --</option>
                                     @foreach ($pejabat as $p)
-                                        <option value="{{ $p->id_pejabat }}">
+                                        <option value="{{ $p->id }}">
                                             {{ $p->nama_jabatan }}
                                         </option>
                                     @endforeach
@@ -113,7 +113,7 @@
                                 <select name="id_tujuan" class="form-control">
                                     <option value="">-- Semua Tujuan --</option>
                                     @foreach ($tujuan as $t)
-                                        <option value="{{ $t->id_tujuan }}">
+                                        <option value="{{ $t->id }}">
                                             {{ $t->nama_tujuan }}
                                         </option>
                                     @endforeach

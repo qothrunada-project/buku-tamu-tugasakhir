@@ -48,7 +48,6 @@ class LaporanController extends Controller
         if ($request->instansi) {
             $query->where('instansi', 'like', '%' . $request->instansi . '%');
         }
-
         //AMBIL DATA
         $tamu = $query->with(['pejabat', 'tujuan'])->get();
 

@@ -37,13 +37,13 @@ return new class extends Migration
 
             // Foreign Key Pejabat
             $table->foreign('id_pejabat')
-                ->references('id_pejabat')
+                ->references('id')
                 ->on('pejabat')
                 ->nullOnDelete();
 
             // Foreign Key Tujuan
             $table->foreign('id_tujuan')
-                ->references('id_tujuan')
+                ->references('id')
                 ->on('tujuan_kunjungan')
                 ->nullOnDelete();
         });

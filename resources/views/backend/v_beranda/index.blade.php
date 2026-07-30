@@ -74,60 +74,47 @@
         <div class="row mt-4">
             <div class="col-12">
                 <div class="card">
-                    <div class="row mt-4">
-                        <div class="col-12">
-                            <div class="card">
-                                <div class="card-header d-flex justify-content-between align-items-center">
-                                    <h4>Statistik Tamu</h4>
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4>Statistik Tamu</h4>
 
-                                    <div class="d-flex align-items-center">
-                                        <button id="downloadChart" class="btn btn-success btn-sm mr-2">
-                                            <i class="fas fa-image"></i>
-                                            Unduh Statistik
-                                        </button>
+                        <div class="d-flex align-items-center">
+                            <button id="downloadChart" class="btn btn-success btn-sm mr-2">
+                                <i class="fas fa-image"></i>
+                                Unduh Statistik
+                            </button>
 
-                                        <div class="dropdown">
-                                            <button class="btn btn-outline-primary btn-sm dropdown-toggle" type="button"
-                                                id="filterMenu" data-toggle="dropdown" aria-haspopup="true"
-                                                aria-expanded="false">
-                                                {{ ucfirst($filter) }}
-                                            </button>
+                            <div class="dropdown">
+                                <button class="btn btn-outline-primary btn-sm dropdown-toggle" type="button"
+                                    id="filterMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    {{ ucfirst($filter) }}
+                                </button>
 
-                                            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="filterMenu">
+                                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="filterMenu">
 
-                                                <a class="dropdown-item"
-                                                    href="{{ route('backend.beranda', ['filter' => 'hari']) }}">
-                                                    Per-Hari (7 Hari)
-                                                </a>
+                                    <a class="dropdown-item" href="{{ route('backend.beranda', ['filter' => 'hari']) }}">
+                                        Per-Hari (7 Hari)
+                                    </a>
 
-                                                <a class="dropdown-item"
-                                                    href="{{ route('backend.beranda', ['filter' => 'minggu']) }}">
-                                                    Per-Minggu (4 Minggu)
-                                                </a>
+                                    <a class="dropdown-item" href="{{ route('backend.beranda', ['filter' => 'minggu']) }}">
+                                        Per-Minggu (4 Minggu)
+                                    </a>
 
-                                                <a class="dropdown-item"
-                                                    href="{{ route('backend.beranda', ['filter' => 'bulan']) }}">
-                                                    Per-Bulan (Tahun Ini)
-                                                </a>
+                                    <a class="dropdown-item" href="{{ route('backend.beranda', ['filter' => 'bulan']) }}">
+                                        Per-Bulan (Tahun Ini)
+                                    </a>
 
-                                                <a class="dropdown-item"
-                                                    href="{{ route('backend.beranda', ['filter' => 'tahun']) }}">
-                                                    Per-Tahun (5 Tahun)
-                                                </a>
+                                    <a class="dropdown-item" href="{{ route('backend.beranda', ['filter' => 'tahun']) }}">
+                                        Per-Tahun (5 Tahun)
+                                    </a>
 
-                                            </div>
-                                        </div>
-                                    </div>
                                 </div>
-
-                                <div class="card-body">
-                                    <canvas id="tamuChart" height="100"></canvas>
-                                </div>
-
                             </div>
                         </div>
                     </div>
 
+                    <div class="card-body">
+                        <canvas id="tamuChart" height="100"></canvas>
+                    </div>
                 </div>
             </div>
         @endsection
